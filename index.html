@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"> 
+    <title>Neymar</title>
+
+    <link rel="icon" href="favicon.ico" sizes="16x16">
+
+    <style>
+        
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #444, #111);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  line-height: 2.0;
+}
+
+
+        
+        h1 {
+            font-size: 3em;
+            color: rgb(221, 255, 0); 
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid rgb(255, 255, 0);
+        }   
+
+        
+        h2 {
+            font-size: 2.5em;
+            margin-top: 30px;
+            color: rgb(204, 255, 0);
+            padding-bottom: 5px;
+            border-bottom: 2px solid rgb(242, 255, 0);
+        }
+
+        h3, h4 {
+            font-size: 1.2em;
+            margin-left: 30px;
+            color: #fff;
+        }
+
+       
+        section {
+            padding: 20px;
+            margin: 30px auto;
+            max-width: 900px;
+            background-color: #222;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7);
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+
+        
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            font-size: 1.1em;
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        li::before {
+            content: "•";
+            color: rgb(243, 223, 6);
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        
+        figure {
+            text-align: center;
+            margin: 40px 0;
+        }
+
+        figure img {
+            max-width: 80%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+        }
+
+        
+        table {
+            width: 100%;
+            margin: 20px 0;
+            border-collapse: collapse;
+            background-color: #333;
+            border-radius: 10px;
+            overflow: hidden;
+        
+        }
+        .accordion-item {
+  background-color: #000;
+  border: 1px solid #444;
+}
+
+.accordion-button {
+  background-color: #000;
+  color: white;
+}
+.accordion-body {
+  background-color: #111;
+  color: white;
+}
+
+        table th, table td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #444;
+        }
+
+        table th {
+            background-color: rgb(201, 213, 25);
+            color: #fff;
+        }
+
+        table td {
+            background-color: #222;
+            color: #ffffff;
+        }
+
+        
+        iframe {
+            display: block;
+            margin: 40px auto;
+            border-radius: 10px;
+            border: none;
+        }
+
+        
+        .section-title {
+            font-size: 1.8em;
+            color: rgb(201, 213, 25);
+            margin-bottom: 15px;
+        }
+
+        
+        .section-content {
+            margin: 20px 0;
+            color: #fff;
+        }
+        .alert-neymar {
+  background-color: #222;
+  color: rgb(221, 255, 0);
+  border: 1px solid rgb(221, 255, 0);
+}
+
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2em;
+                }
+
+            h2 {
+                font-size: 1.8em;
+            }
+
+            
+
+            figure img {
+                max-width: 100%;
+            }
+
+            iframe {
+                width: 100%;
+            }   
+}
+        
+
+    </style>
+</head>
+<body>
+
+
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><i class="bi bi-dribbble"></i>Neymar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#historia">Historia</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#adulto">Vida Adulta</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="formulario.html">Seja um Fã</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Mais Coisas
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#importante">Momentos importantes</a></li>
+            <li><a class="dropdown-item" href="#titulos">Titulos Importantes</a></li>
+            <li><hr class="dropdown-divider"></li>
+             <li><a class="dropdown-item" href="#quase-titulos">Os Quase Titulos</a></li>
+             <li><a class="dropdown-item" href="#familia">Familia</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Procurar" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Procurar</button>
+      </form>
+    </div>
+  </div>
+</nav>
+ <div class="alert alert-neymar text-center">
+   Neymar é o Maior Artilheiro Com a Camisa Da Seleção Somando 78 gols.
+</div>
+<div class="container-fluid">
+
+
+    <hr>
+
+    <section id="historia">
+        <div class="row">
+        <div class="col-md-12">
+        <h1><b><i class="bi bi-dribbble"></i>História do Neymar</b></h1>
+        </div>
+  <div class="col-md-6">
+        <h2>Nascimento</h2>
+        
+        <p>Nome completo: <i>Neymar da Silva Santos Júnior</i><br>
+           Data de nascimento: 5 de fevereiro de 1992<br>
+           Local de nascimento: Mogi das Cruzes, São Paulo, Brasil<br>
+           Pais: Neymar da Silva Santos (pai) e Nadine Gonçalves (mãe)<br>
+           Neymar nasceu em uma família simples e cristã. Seu pai, Neymar Santos, foi jogador de futebol e mais tarde se tornou o empresário do filho.
+        </p></div>
+           
+        <div class="col-md-6">
+        <h2>Começo no futebol</h2>
+        
+        <p>Desde pequeno, <u>Neymar</u> mostrou muito talento com a bola, e seu pai foi uma figura fundamental no incentivo à carreira esportiva dele.
+           Quando ele ainda era criança, a família se mudou para São Vicente e depois para Santos (ambas cidades do litoral paulista), onde a carreira de <u>Neymar</u> começou a se desenvolver de verdade. Com 11 anos, ele entrou para a base do Santos Futebol Clube, e desde cedo já era considerado um fenômeno.
+        </p>
+           </div>
+        </div>
+    </section>
+
+    <section id="adulto">
+        <h1><i class="bi bi-dribbble"></i>Começo da vida Adulta</h1>
+        <h2>Estreia pelo Futebol Profissional</h2>
+        <p>Data da estreia: 7 de março de 2009<br>
+           Clube: Santos Futebol Clube<br>
+           Jogo: Santos x Oeste<br>
+           Competição: Campeonato Paulista<br>
+           Idade na estreia: 17 anos
+        </p>
+        <h3><u>Neymar</u> estreou no time profissional do Santos com apenas 17 anos, depois de muita expectativa da torcida e da mídia. Ele já era tratado como uma joia da base, com comparações a Robinho e até a Pelé (ambos revelados no Santos também).</h3>
+        <h4><u>Neymar</u> entrou no segundo tempo, com a camisa 18.</h4>
+        <p>Apesar de não ter marcado, mostrou habilidade e personalidade, com dribles e arrancadas que animaram a torcida. O Santos venceu o jogo por 2 a 1.</p>
+    </section>
+
+    <section id="importante">
+    
+        <h1><i class="bi bi-dribbble"></i>Momentos Importantes da Carreira</h1>
+  <div class="card bg-dark text-white">
+    
+    <img src="o-impossivel-aconteceu.jpg" class="card-img-top" alt="Neymar 6x1">
+
+    <div class="card-body">
+      <h5 class="card-title">O Dia do Milagre (6x1)</h5>
+      <p class="card-text">
+        Em 2017, Neymar foi o grande destaque na virada histórica do Barcelona contra o PSG.
+        O time precisava de um milagre — e ele aconteceu. Neymar marcou dois gols e deu uma assistência
+        no incrível 6x1, uma das maiores partidas da história do futebol.
+      </p>
+    </div>
+
+  </div>
+</div>  
+            <div class="container my-5">
+  <h2 class="text-center text-warning mb-4">Momentos importantes da carreira</h2>
+
+  <ul class="neymar">
+
+    <li class="neymar-item">Brasil Santos FC (2009–2013)</li>
+    <li class="neymar-item">2009: Estreia como profissional (7 de março) e faz seu primeiro gol uma semana depois.</li>
+    <li class="neymar-item">2010: Campeão Paulista (5x1 na final).</li>
+    <li class="neymar-item">2011: Campeão da Libertadores da América.</li>
+    <li class="neymar-item">2013: Se despede do Santos e vai para o Barcelona.</li>
+
+    <li class="neymar-item">Espanha Barcelona (2013–2017)</li>
+    <li class="neymar-item">2015: Trio MSN e Tríplice Coroa.</li>
+    <li class="neymar-item">2017: A histórica virada do 6x1.</li>
+
+    <li class="neymar-item">França PSG (2017–2023)</li>
+    <li class="neymar-item">2018–2020: Vários títulos nacionais.</li>
+
+  </ul>
+</div>
+    </section>
+ <section id="quase-titulos">
+    <h1>Os Quase títulos de Neymar</h1>
+    <div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Quase Campeão do mundial 2011
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Foi bom enquanto durou. Não há time que se iguale ao Barcelona neste mundo. Vai ver é por isso que já se tornou clichê dizer que a equipe de Messi é de outro planeta. O Santos sonhava, mas não foi páreo para o Barça. Mesmo escalando três zagueiros para tentar brecar a equipe catalã, o Peixe foi encurralado. Respeitou demais o Barcelona. Perdeu por 4 a 0, sem ver a cor da bola, e volta ao Brasil sem a terceira estrela.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Quase Campeão da Champions 2020
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Neymar teve um desempenho memorável na Liga dos Campeões 2019/20, liderando o PSG à sua primeira final, mas terminou como vice-campeão após derrota por 1 a 0 para o Bayern de Munique. O brasileiro foi decisivo nas quartas e semifinais, marcando três gols e dando quatro assistências em sete jogos naquela temporada</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Copa America 2021
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Neymar foi o principal destaque do Brasil na Copa América 2021, terminando como vice-campeão após derrota por 1 a 0 para a Argentina na final no Maracanã. Apesar de não marcar na final, ele encerrou o torneio com 2 gols e 4 assistências em 6 jogos, sendo o maior garçom e um dos principais criadores de jogadas da competição, sofrendo muitas faltas e liderando dribles</div>
+    </div>
+  </div>
+</div>
+ </section>
+    <section id="titulos">
+        <div id="carouselExampleCaptions" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+    <h1>Títulos do Neymar</h1>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="neymar.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Primeiro título importante</h5>
+        <p>Copa Libertadores da América 2011, Conquistada pelo Santos</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="neymar.champions.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Primeira e única Champions League</h5>
+        <p>Conquistada pelo Barcelona, com o lendario trio MSN</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="neymar.mundial.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>O Menino que Conquistou o Mundo</h5>
+        <p>Campeão do Mundial de Clubes da Fifa, no mesmo ano que ganhou a Champions</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+    </section>
+
+       <section id="familia">
+        <h2>Sua família</h2>
+        <figure>
+            <img src="neymar.familia" alt="Neymar">
+        </figure>
+    </section>
+
+    <section>
+        <h2>Estádio em que Neymar joga atualmente pelo Santos FC</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3646.26636121917!2d-46.341404223621296!3d-23.951019476025248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce0368d089229b%3A0xae243f28a776ae4d!2sEst%C3%A1dio%20Vila%20Belmiro!5e0!3m2!1spt-BR!2sbr!4v1749489394144!5m2!1spt-BR!2sbr" width="600" height="450" style="border-radius: 5px;"></iframe>
+    </section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
